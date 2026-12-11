@@ -1,0 +1,12 @@
+<form class="form" id="cpau-form-contact" data-cpau-form method="post" action="{{action}}" novalidate aria-labelledby="write"><!--cpau-hidden-->
+      <h2 id="write">Send Us a Message</h2>
+      <div><label for="c-name">Your Name</label><input id="c-name" name="name" autocomplete="name" required aria-describedby="c-name-e"><span id="c-name-e" class="field-error"></span></div>
+      <div><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="c-email-e"><span id="c-email-e" class="field-error"></span></div>
+      <div><label for="c-topic">What Is It About?</label><select id="c-topic" name="topic"><option>Membership</option><option>CPD and supervision</option><option>Checking a member</option><option>Media request</option><option>Partnership</option><option>Something else</option></select></div>
+      <div><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="5" required aria-describedby="c-msg-e"></textarea><span id="c-msg-e" class="field-error"></span></div>
+      <div class="hp" aria-hidden="true"><label for="c-web">Leave this empty</label><input id="c-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <label class="check" for="c-ok"><input id="c-ok" name="consent" type="checkbox" required data-msg="Please tick this box so we can use your details to reply." aria-describedby="c-ok-e"><span>I agree that CPAU can use these details to reply to me, as set out in CPAU's <a href="{{home}}/privacy/">Privacy Policy</a>.</span></label>
+      <span id="c-ok-e" class="field-error"></span>
+      <button class="btn btn-main" type="submit" style="justify-self:start">Send Message</button>
+      <p class="form-status" role="status"></p>
+    </form>

@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "home",
+    "title": "Home",
+    "file": "home.html",
+    "description": "The national association for clinical psychologists in Uganda. Find support, join CPAU, and follow our CPD, supervision and advocacy work."
+  },
+  {
+    "slug": "about",
+    "title": "About Us",
+    "file": "about.html",
+    "description": "Who CPAU is: founded in 2025, based in Mbalwa \u2013 Namugongo, its objectives, Executive Committee, governance and partnerships."
+  },
+  {
+    "slug": "what-we-do",
+    "title": "What We Do",
+    "file": "what-we-do.html",
+    "description": "CPAU's work: CPD, clinical supervision, ethics, advocacy and public education, and how clinical psychologists differ from other mental health professionals."
+  },
+  {
+    "slug": "get-help",
+    "title": "Get Help Now",
+    "file": "get-help.html",
+    "description": "Emergency numbers and free mental health helplines in Uganda, and how to find a clinical psychologist."
+  },
+  {
+    "slug": "find-a-psychologist",
+    "title": "Find a Clinical Psychologist",
+    "file": "find-a-psychologist.html",
+    "description": "Search for a CPAU member by district, language and the help you need. The directory lists only members who have agreed to be listed."
+  },
+  {
+    "slug": "membership",
+    "title": "Membership",
+    "file": "membership.html",
+    "description": "Join CPAU: benefits, membership types, eligibility and how to apply as a clinical psychologist or student in Uganda."
+  },
+  {
+    "slug": "cpd-supervision",
+    "title": "CPD and Supervision",
+    "file": "cpd-supervision.html",
+    "description": "Upcoming CPD sessions for clinical psychologists in Uganda, and how CPAU's clinical supervision groups work."
+  },
+  {
+    "slug": "advocacy",
+    "title": "Advocacy",
+    "file": "advocacy.html",
+    "description": "How CPAU works with the Ministry of Health and sister associations to bring clinical psychologists into public care in Uganda."
+  },
+  {
+    "slug": "news-events",
+    "title": "News and Events",
+    "file": "news-events.html",
+    "description": "News, statements, AGM notices and events from the Clinical Psychologists Association Uganda."
+  },
+  {
+    "slug": "contact",
+    "title": "Contact Us",
+    "file": "contact.html",
+    "description": "Contact the Clinical Psychologists Association Uganda about membership, CPD, media requests or partnerships."
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy Policy",
+    "file": "privacy.html",
+    "description": "How the Clinical Psychologists Association Uganda collects, uses and protects personal information."
+  },
+  {
+    "slug": "committees",
+    "title": "Committees",
+    "file": "committees.html",
+    "description": "CPAU's nine member committees: what each one does, how they work, who can apply and how to send an expression of interest."
+  },
+  {
+    "slug": "merch",
+    "title": "Merch",
+    "file": "merch.html",
+    "description": "Order CPAU T-shirts and other merchandise from the Clinical Psychologists Association Uganda."
+  },
+  {
+    "slug": "gallery",
+    "title": "Gallery",
+    "file": "gallery.html",
+    "description": "Photos from CPAU trainings, clinical supervision sessions, AGMs and community mental health work in Uganda."
+  },
+  {
+    "slug": "register",
+    "title": "Register Now",
+    "file": "register.html",
+    "description": "Apply for CPAU membership and create your MyCPAU account: Full, Student, Affiliate or Corporate Member."
+  },
+  {
+    "slug": "mycpau",
+    "title": "MyCPAU",
+    "file": "mycpau.html",
+    "description": "Sign in to MyCPAU, the CPAU member account: membership status, payments, receipts, certificates and CPD."
+  },
+  {
+    "slug": "resources",
+    "title": "Resources",
+    "file": "resources.html",
+    "description": "Mental health fact sheets, guides, laws and policy documents from the Clinical Psychologists Association Uganda."
+  }
+]

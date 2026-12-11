@@ -1,0 +1,132 @@
+{
+  "source": "Colours taken from the CPAU logo (CPAU Logo 2.jpg), 4 December 2026. Editorial overhaul (Bain-style layout, CPAU colours, Inter) 5 December 2026.",
+  "color": {
+    "accent": {
+      "value": "#1f6f37",
+      "note": "Logo ring, dark edge. The one accent: buttons, links, active nav, rules on heroes."
+    },
+    "help": {
+      "value": "#8dc63f",
+      "note": "Logo ring, bright edge. Get help buttons only."
+    },
+    "brand-light": {
+      "value": "#c3e59a",
+      "note": "Large figures on the near-black band."
+    },
+    "text": {
+      "value": "#111412"
+    },
+    "text-muted": {
+      "value": "#545b56"
+    },
+    "bg": {
+      "value": "#ffffff"
+    },
+    "bg-alt": {
+      "value": "#f4f6f3",
+      "note": "Very pale grey-green section background"
+    },
+    "border": {
+      "value": "#dfe3df",
+      "note": "Light dividers"
+    },
+    "rule": {
+      "value": "#111412",
+      "note": "Strong 1px rules above cards, events, facts, FAQs"
+    },
+    "focus": {
+      "value": "#1f6f37"
+    },
+    "dark-band": {
+      "value": "#111412",
+      "note": "Statistic bands and footer"
+    },
+    "warning-chip-bg": {
+      "value": "#fff3d6",
+      "note": "Confirm and Sample tags only"
+    },
+    "error": {
+      "value": "#8a2c12"
+    }
+  },
+  "dark-theme": {
+    "bg": "#0e1110",
+    "text": "#eef1ee",
+    "text-muted": "#a9b2ab",
+    "accent-text": "#8dc63f",
+    "bg-alt": "#161b18",
+    "border": "#2b322d",
+    "focus": "#9fd65c"
+  },
+  "contrast": {
+    "#111412 on #ffffff": "18.54 : 1",
+    "#545b56 on #ffffff": "6.98 : 1",
+    "#545b56 on #f4f6f3": "6.42 : 1",
+    "#1f6f37 on #ffffff": "6.2 : 1",
+    "#1f6f37 on #f4f6f3": "5.7 : 1",
+    "#ffffff on #1f6f37": "6.2 : 1",
+    "#111412 on #8dc63f": "9.08 : 1",
+    "#d5dbd6 on #111412": "13.18 : 1",
+    "#a9b2ab on #111412": "8.51 : 1",
+    "#c3e59a on #111412": "13.24 : 1",
+    "#b9c2bb on #111412": "10.15 : 1",
+    "#8dc63f on #0e1110": "9.29 : 1",
+    "#a9b2ab on #0e1110": "8.72 : 1",
+    "#5a4100 on #fff3d6": "8.69 : 1"
+  },
+  "font": {
+    "heading": "Inter 700, tight tracking (-0.03em), fallback Segoe UI, Arial, sans-serif",
+    "body": "Inter 400/500/600, fallback Segoe UI, Arial, sans-serif",
+    "labels": "Inter 600, 14–15px, Title Case, no all-caps (breadcrumbs, table heads, footer headings)",
+    "files": "Self-hosted: assets/fonts/inter-latin-wght-normal.woff2 (48 KB, weights 100–900) plus a latin-ext file loaded only when needed. Free under the SIL Open Font License"
+  },
+  "size": {
+    "base": "17px",
+    "h1": "38–72px (home 42–88px)",
+    "h2": "28–44px",
+    "h3": "20px",
+    "small": "15px",
+    "minimum": "13px"
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    72
+  ],
+  "radius": {
+    "all": "0 (square edges)",
+    "chip": "2px",
+    "logo": "circle"
+  },
+  "tap-target": "48px minimum height for buttons and inputs",
+  "breakpoints": {
+    "stack-columns": "820px",
+    "nav-second-row": "always (logo and buttons on row one, menu on row two)",
+    "table-stack": "700px"
+  },
+  "logo-palette": {
+    "note": "Sampled from CPAU Logo 2.jpg on 5 December 2026. Every brand colour on the site and portal comes from this set or a tint of it.",
+    "green-deep": "#1f6f37 (dark edge of the ring, used as the accent)",
+    "green-mid": "#34863d",
+    "green": "#579544",
+    "green-bright": "#76b345",
+    "lime": "#8cc250 / #8dc63f (Get help)",
+    "olive-black": "#2f402c",
+    "black": "#000100 → text #111412",
+    "white": "#ffffff",
+    "off-white": "#f2f4f0"
+  },
+  "non-brand": {
+    "note": "Functional colours, not part of the brand",
+    "confirm-and-sample-tags": "amber #fff3d6 / #5a4100, draft review only, removed at launch",
+    "error": "#8a2c12"
+  }
+}

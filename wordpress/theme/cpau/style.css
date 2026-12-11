@@ -1,0 +1,26 @@
+/*
+Theme Name: CPAU
+Theme URI: https://www.cpau.example
+Author: Clinical Psychologists Association Uganda
+Description: Theme for the Clinical Psychologists Association Uganda. On activation it creates the CPAU pages (Home, About, What we do, Get help, Find a psychologist, Membership, CPD and supervision, Advocacy, News and events, Contact, Privacy), sets the home page and builds the main menu. Colours come from the CPAU logo. Font: Inter.
+Version: 1.8.1
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: cpau
+*/
+
+/* Main styles live in assets/css/styles.css. These rules adjust WordPress output only. */
+.wp-block-html { margin: 0; }
+.entry { max-width: 760px; }
+.entry img { border-radius: 0; }
+.entry h2 { margin-top: 1.4em; }
+.alignwide { max-width: var(--max); }
+.screen-reader-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.admin-bar .site-header { top: 32px; }
+@media (max-width: 782px) { .admin-bar .site-header { top: 46px; } }
+.post-list { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.pagination { margin-top: 24px; display: flex; gap: 8px; flex-wrap: wrap; }
+.pagination a, .pagination span { padding: 10px 14px; border: 1px solid var(--line); border-radius: 0; text-decoration: none; min-height: 44px; }

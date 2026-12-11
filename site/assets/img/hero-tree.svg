@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 380" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f8ee"/><stop offset="1" stop-color="#dcedc6"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe4e2"/><stop offset="1" stop-color="#b7d6d2"/></linearGradient>
+  </defs>
+  <rect width="1440" height="380" fill="url(#sky)"/>
+  <circle cx="420" cy="120" r="58" fill="#fff3d6"/>
+  <path d="M0 196 C180 160 360 186 560 168 C760 150 980 178 1200 156 C1320 146 1390 152 1440 150 V380 H0Z" fill="#c3e59a"/>
+  <rect y="208" width="1440" height="34" fill="url(#water)"/>
+  <path d="M120 222 h120 M380 230 h90 M600 220 h140 M1180 226 h110" stroke="#f4f8ee" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M0 250 C240 226 470 244 720 232 C980 220 1200 240 1440 226 V380 H0Z" fill="#8dc63f"/>
+  <path d="M0 296 C300 268 560 292 820 276 C1060 262 1260 284 1440 270 V380 H0Z" fill="#579544"/>
+  <path d="M0 336 C340 312 640 334 940 318 C1170 306 1320 322 1440 314 V380 H0Z" fill="#34863d"/>
+  <path d="M560 380 C620 350 700 336 780 326 C830 320 860 318 880 316" stroke="#f4f8ee" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- shade tree -->
+  <path d="M952 316 C956 270 950 238 940 214 L962 212 C972 236 980 268 978 316Z" fill="#2f402c"/>
+  <path d="M948 232 C920 214 896 206 872 204 M966 226 C994 206 1020 198 1046 198" stroke="#2f402c" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <ellipse cx="960" cy="186" rx="168" ry="36" fill="#1f6f37"/>
+  <ellipse cx="900" cy="168" rx="92" ry="28" fill="#34863d"/>
+  <ellipse cx="1030" cy="164" rx="98" ry="30" fill="#34863d"/>
+  <ellipse cx="966" cy="150" rx="84" ry="26" fill="#579544"/>
+  <!-- bench and two people talking -->
+  <rect x="846" y="300" width="96" height="7" fill="#2f402c"/>
+  <rect x="852" y="307" width="6" height="16" fill="#2f402c"/>
+  <rect x="930" y="307" width="6" height="16" fill="#2f402c"/>
+  <circle cx="872" cy="257" r="10" fill="#6b4423"/>
+  <path d="M858 300 C858 280 862 270 872 270 C884 270 888 282 888 300Z" fill="#1f6f37"/>
+  <path d="M866 300 L862 322 M880 300 L884 322" stroke="#2f402c" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="916" cy="255" r="10" fill="#8a5a2b"/>
+  <path d="M902 300 C902 280 906 268 916 268 C927 268 932 280 932 300Z" fill="#f6dc9c"/>
+  <path d="M908 300 L904 322 M924 300 L928 322" stroke="#2f402c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M886 284 C892 280 898 280 904 284" stroke="#6b4423" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- birds -->
+  <path d="M640 96 q8 -8 16 0 q8 -8 16 0 M700 120 q6 -6 12 0 q6 -6 12 0" stroke="#34863d" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- distant trees -->
+  <path d="M220 270 l12 -34 l12 34Z M248 272 l9 -26 l9 26Z M1250 262 l12 -32 l12 32Z" fill="#2f402c" opacity=".8"/>
+</svg>

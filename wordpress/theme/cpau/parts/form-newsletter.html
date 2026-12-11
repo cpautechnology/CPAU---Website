@@ -1,0 +1,11 @@
+<form class="form" id="cpau-form-newsletter" data-cpau-form method="post" action="{{action}}" novalidate aria-labelledby="brief-form-h"><!--cpau-hidden-->
+        <h3 id="brief-form-h">Subscribe to The CPAU Brief</h3>
+        <div><label for="n-name">Full Name</label><input id="n-name" name="name" autocomplete="name" required aria-describedby="n-name-e"><span id="n-name-e" class="field-error"></span></div>
+        <div><label for="n-email">Email Address</label><input id="n-email" name="email" type="email" autocomplete="email" required aria-describedby="n-email-e"><span id="n-email-e" class="field-error"></span></div>
+        <div><label for="n-who">I Am a <span class="hint">(optional)</span></label><select id="n-who" name="audience"><option value="">Choose one</option><option>Clinical Psychologist</option><option>Student or Trainee</option><option>Member of the Public</option><option>Partner or Government Official</option><option>Journalist</option></select></div>
+        <div class="hp" aria-hidden="true"><label for="n-web">Leave this empty</label><input id="n-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="check" for="n-ok"><input id="n-ok" name="consent" type="checkbox" required data-msg="Please tick this box so we can email you." aria-describedby="n-ok-e"><span>I agree that CPAU can email me The CPAU Brief and use my details as set out in CPAU's <a href="{{home}}/privacy/">Privacy Policy</a>. I can unsubscribe at any time</span></label>
+        <span id="n-ok-e" class="field-error"></span>
+        <button class="btn btn-main" type="submit" style="justify-self:start">Subscribe</button>
+        <p class="form-status" role="status"></p>
+      </form>

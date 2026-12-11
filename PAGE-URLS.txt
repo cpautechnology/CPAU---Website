@@ -1,0 +1,74 @@
+CPAU WEBSITE: FULL ADDRESS OF EVERY PAGE
+
+Replace YOUR-DOMAIN with the CPAU domain (for example cpau.or.ug).
+
+Live preview (all pages, clickable): https://claude.ai/artifact/KwNLR2QwC6Mb1Ha8gSA4kP
+
+1. WordPress (Plugin or Theme)
+
+Home                          https://YOUR-DOMAIN/
+About Us                      https://YOUR-DOMAIN/about/
+What We Do                    https://YOUR-DOMAIN/what-we-do/
+Membership                    https://YOUR-DOMAIN/membership/
+CPD and Supervision           https://YOUR-DOMAIN/cpd-supervision/
+Register Now                  https://YOUR-DOMAIN/register/
+MyCPAU                        https://YOUR-DOMAIN/mycpau/
+Advocacy                      https://YOUR-DOMAIN/advocacy/
+News and Events               https://YOUR-DOMAIN/news-events/
+Committees                    https://YOUR-DOMAIN/committees/
+Resources                     https://YOUR-DOMAIN/resources/
+Get Help Now                  https://YOUR-DOMAIN/get-help/
+Find a Clinical Psychologist  https://YOUR-DOMAIN/find-a-psychologist/
+Contact Us                    https://YOUR-DOMAIN/contact/
+Gallery                       https://YOUR-DOMAIN/gallery/
+Merch                         https://YOUR-DOMAIN/merch/
+Privacy Policy                https://YOUR-DOMAIN/privacy/
+
+Set Settings > Permalinks to "Post name" so these addresses work. After install, Tools > CPAU Site shows the real addresses.
+
+2. GitHub Pages (repository CPAU---Website)
+
+Home                          https://cpautechnology.github.io/CPAU---Website/index.html
+About Us                      https://cpautechnology.github.io/CPAU---Website/about.html
+What We Do                    https://cpautechnology.github.io/CPAU---Website/what-we-do.html
+Membership                    https://cpautechnology.github.io/CPAU---Website/membership.html
+CPD and Supervision           https://cpautechnology.github.io/CPAU---Website/cpd-supervision.html
+Register Now                  https://cpautechnology.github.io/CPAU---Website/register.html
+MyCPAU                        https://cpautechnology.github.io/CPAU---Website/mycpau.html
+Advocacy                      https://cpautechnology.github.io/CPAU---Website/advocacy.html
+News and Events               https://cpautechnology.github.io/CPAU---Website/news-events.html
+Committees                    https://cpautechnology.github.io/CPAU---Website/committees.html
+Resources                     https://cpautechnology.github.io/CPAU---Website/resources.html
+Get Help Now                  https://cpautechnology.github.io/CPAU---Website/get-help.html
+Find a Clinical Psychologist  https://cpautechnology.github.io/CPAU---Website/find-a-psychologist.html
+Contact Us                    https://cpautechnology.github.io/CPAU---Website/contact.html
+Gallery                       https://cpautechnology.github.io/CPAU---Website/gallery.html
+Merch                         https://cpautechnology.github.io/CPAU---Website/merch.html
+Privacy Policy                https://cpautechnology.github.io/CPAU---Website/privacy.html
+
+3. Any Web Host (upload the HTML folder)
+
+Home                          https://YOUR-DOMAIN/index.html
+About Us                      https://YOUR-DOMAIN/about.html
+What We Do                    https://YOUR-DOMAIN/what-we-do.html
+Membership                    https://YOUR-DOMAIN/membership.html
+CPD and Supervision           https://YOUR-DOMAIN/cpd-supervision.html
+Register Now                  https://YOUR-DOMAIN/register.html
+MyCPAU                        https://YOUR-DOMAIN/mycpau.html
+Advocacy                      https://YOUR-DOMAIN/advocacy.html
+News and Events               https://YOUR-DOMAIN/news-events.html
+Committees                    https://YOUR-DOMAIN/committees.html
+Resources                     https://YOUR-DOMAIN/resources.html
+Get Help Now                  https://YOUR-DOMAIN/get-help.html
+Find a Clinical Psychologist  https://YOUR-DOMAIN/find-a-psychologist.html
+Contact Us                    https://YOUR-DOMAIN/contact.html
+Gallery                       https://YOUR-DOMAIN/gallery.html
+Merch                         https://YOUR-DOMAIN/merch.html
+Privacy Policy                https://YOUR-DOMAIN/privacy.html
+
+Useful Section Links (add after the WordPress address)
+
+Key Notice: ACGMHC 2027   news-events/#acgmhc-2027
+The CPAU Brief            news-events/#brief
+Renew Membership          mycpau/#renew
+How's the Day Going?      /#how-are-you (home page)

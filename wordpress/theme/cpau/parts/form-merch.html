@@ -1,0 +1,14 @@
+<form class="form" id="cpau-form-merch" data-cpau-form method="post" action="{{action}}" novalidate aria-labelledby="order"><!--cpau-hidden-->
+      <h2 id="order">Order Merch</h2>
+      <div><label for="o-name">Full Name</label><input id="o-name" name="name" autocomplete="name" required aria-describedby="o-name-e"><span id="o-name-e" class="field-error"></span></div>
+      <div><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="o-phone-e"><span id="o-phone-e" class="field-error"></span></div>
+      <div><label for="o-email">Email</label><input id="o-email" name="email" type="email" autocomplete="email" required aria-describedby="o-email-e"><span id="o-email-e" class="field-error"></span></div>
+      <div><label for="o-item">Item</label><select id="o-item" name="item" required aria-describedby="o-item-e"><option>CPAU T-Shirt</option></select><span id="o-item-e" class="field-error"></span></div>
+      <div><label for="o-size">Size</label><select id="o-size" name="size" required aria-describedby="o-size-e"><option value="">Choose a size</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select><span class="hint"><span class="chip">Confirm sizes</span></span><span id="o-size-e" class="field-error"></span></div>
+      <div><label for="o-qty">Quantity</label><input id="o-qty" name="quantity" type="number" inputmode="numeric" min="1" max="50" value="1" required aria-describedby="o-qty-e"><span id="o-qty-e" class="field-error"></span></div>
+      <div class="hp" aria-hidden="true"><label for="o-web">Leave this empty</label><input id="o-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <label class="check" for="o-ok"><input id="o-ok" name="consent" type="checkbox" required data-msg="Please tick this box so we can process your order." aria-describedby="o-ok-e"><span>I agree that CPAU can use these details to process my order, as set out in CPAU's <a href="{{home}}/privacy/">Privacy Policy</a></span></label>
+      <span id="o-ok-e" class="field-error"></span>
+      <button class="btn btn-main" type="submit" style="justify-self:start">Send Order</button>
+      <p class="form-status" role="status"></p>
+    </form>
