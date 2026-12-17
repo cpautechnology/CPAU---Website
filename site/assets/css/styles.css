@@ -377,6 +377,20 @@ main :is(.pillars, .grid, .card, .cols .cols, .facts, details, .steps, .conf-fac
 .const-list li { margin: 8px 0; }
 
 /* ---------- Our Values: quieter rings on one thin line ---------- */
+.vacro { margin: 28px 0 4px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 6px 16px; font-size: clamp(28px, 4.4vw, 46px); font-weight: 700; letter-spacing: -0.01em; color: #17261b; text-align: center !important; }
+.vacro-lead { color: #276b31; font-weight: 600; }
+.vacro-letters { display: inline-flex; align-items: baseline; gap: 0.32em; }
+.vacro-l { font: inherit; color: inherit; background: none; border: 0; padding: 0 0.08em; cursor: pointer; border-bottom: 3px solid transparent; line-height: 1.1; }
+.vacro-l:hover, .vacro-l.on { color: #276b31; border-bottom-color: #8dc63f; }
+.vacro-l:focus-visible { outline: 3px solid #8dc63f; outline-offset: 3px; border-radius: 4px; }
+.vacro-dot { color: #8dc63f; font-size: 0.42em; transform: translateY(-0.35em); }
+.vacro-hint { margin: 0 auto; max-width: none; color: #5b6b60; text-align: center !important; }
+.vring li.on .vr-ring { border-color: #276b31; box-shadow: 0 0 0 4px rgba(141, 198, 63, 0.35), 0 10px 24px rgba(23, 38, 27, 0.08); }
+.vring li.on .vr-core { background: #276b31; color: #fff; }
+.vring li.on .vr-name { color: #276b31; }
+.vr-ring, .vr-core { transition: background-color .2s, box-shadow .2s, border-color .2s, color .2s; }
+@media (prefers-reduced-motion: reduce) { .vr-ring, .vr-core { transition: none; } }
+
 .vring { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: relative; text-align: center; }
 .vring::before { content: ""; position: absolute; top: 56px; left: calc(100% / 12); right: calc(100% / 12); height: 1px; background: #c9dac1; }
 .vring li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center !important; }
