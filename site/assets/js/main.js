@@ -194,26 +194,20 @@ document.querySelectorAll('.flips').forEach(function (wrap) {
   });
 });
 
-/* Our Values: CPAU is P ▪ I ▪ I ▪ I ▪ E ▪ E. A letter lights up its value, and a value lights up its letter */
+/* Our Values tree: tap a letter to light up its value */
 (function () {
-  var letters = document.querySelectorAll('.vacro-l');
-  if (!letters.length) return;
-  var items = document.querySelectorAll('.vring li');
+  var nodes = document.querySelectorAll('.vt-n');
+  if (!nodes.length) return;
   function show(i) {
-    letters.forEach(function (l, k) { l.classList.toggle('on', k === i); l.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
-    items.forEach(function (li, k) { li.classList.toggle('on', k === i); });
-  }
-  letters.forEach(function (l, i) {
-    l.setAttribute('aria-pressed', 'false');
-    l.addEventListener('click', function () {
-      show(i);
-      if (items[i] && window.matchMedia('(max-width: 900px)').matches) items[i].scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    nodes.forEach(function (n, k) {
+      n.classList.toggle('on', k === i);
+      var b = n.querySelector('.vt-l'); if (b) b.setAttribute('aria-pressed', k === i ? 'true' : 'false');
     });
-    l.addEventListener('mouseenter', function () { show(i); });
-    l.addEventListener('focus', function () { show(i); });
+  }
+  nodes.forEach(function (n, i) {
+    var b = n.querySelector('.vt-l');
+    b.addEventListener('click', function () { show(i); });
+    n.addEventListener('mouseenter', function () { show(i); });
+    b.addEventListener('focus', function () { show(i); });
   });
-  items.forEach(function (li, i) { li.addEventListener('mouseenter', function () { show(i); }); });
-  var wrap = document.querySelector('.vring');
-  if (wrap) wrap.addEventListener('mouseleave', function () { show(-1); });
 })();
-
