@@ -194,20 +194,15 @@ document.querySelectorAll('.flips').forEach(function (wrap) {
   });
 });
 
-/* Our Values tree: tap a letter to light up its value */
+/* Our Values tree: tap a letter to flip it and show its value; tap again to flip back */
 (function () {
   var nodes = document.querySelectorAll('.vt-n');
-  if (!nodes.length) return;
-  function show(i) {
-    nodes.forEach(function (n, k) {
-      n.classList.toggle('on', k === i);
-      var b = n.querySelector('.vt-l'); if (b) b.setAttribute('aria-pressed', k === i ? 'true' : 'false');
+  nodes.forEach(function (n) {
+    var b = n.querySelector('.vt-flip');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var on = n.classList.toggle('on');
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
-  }
-  nodes.forEach(function (n, i) {
-    var b = n.querySelector('.vt-l');
-    b.addEventListener('click', function () { show(i); });
-    n.addEventListener('mouseenter', function () { show(i); });
-    b.addEventListener('focus', function () { show(i); });
   });
 })();
