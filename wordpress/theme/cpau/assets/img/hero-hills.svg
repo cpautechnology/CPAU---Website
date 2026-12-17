@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 380" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6f37"/><stop offset="1" stop-color="#579544"/></linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3e59a"/><stop offset="1" stop-color="#8cc250"/></linearGradient>
+  </defs>
+  <rect width="1440" height="380" fill="url(#sky)"/>
+  <circle cx="1110" cy="150" r="70" fill="#f2f4f0" opacity=".85"/>
+  <path d="M0 210 C220 150 420 190 640 160 C860 130 1040 175 1440 140 V380 H0Z" fill="#8cc250" opacity=".5"/>
+  <rect y="232" width="1440" height="40" fill="url(#lake)"/>
+  <path d="M0 262 C260 222 470 250 720 228 C980 206 1180 240 1440 214 V380 H0Z" fill="#76b345"/>
+  <path d="M0 300 C300 262 560 296 820 270 C1060 246 1260 280 1440 262 V380 H0Z" fill="#579544"/>
+  <path d="M0 340 C340 312 640 338 940 318 C1170 304 1320 322 1440 312 V380 H0Z" fill="#34863d"/>
+  <path d="M620 380 C660 350 700 334 760 318 C810 305 850 292 900 282" stroke="#f2f4f0" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <g transform="translate(900 226)"><path d="M0 30 L38 4 L76 30Z" fill="#2f402c"/><rect x="6" y="30" width="64" height="40" fill="#ffffff"/><rect x="6" y="30" width="64" height="6" fill="#f2f4f0"/><rect x="31" y="44" width="14" height="26" fill="#1f6f37"/><rect x="14" y="40" width="10" height="10" fill="#c3e59a"/><rect x="52" y="40" width="10" height="10" fill="#c3e59a"/></g>
+  <g fill="#2f402c"><path d="M210 318 l18 -52 18 52Z"/><path d="M1240 300 l16 -46 16 46Z"/><path d="M1272 306 l13 -36 13 36Z"/></g>
+</svg>
